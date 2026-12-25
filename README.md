@@ -10,7 +10,6 @@ the built-in client interface, and applies a right-to-left (RTL) layout while
 Arabic is selected.
 
 ## Features
-
 - Adds `العربية` to **Settings → General → Language**.
 - Translates 88 built-in client locale namespaces (5,399 entries) extracted from
   DeepSeek Harness 0.3.0-rc.3.
